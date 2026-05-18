@@ -1,0 +1,7 @@
+interface:
+  display_name: "Screenshot Figma Rename"
+  short_description: "Rename Figma cover frames by size"
+  default_prompt: "Use $screenshot-figma-rename to rename cover frames on this Figma page after asking me for the prefix."
+
+policy:
+  allow_implicit_invocation: true
